@@ -12,3 +12,4 @@ C:\Users\labc205\Documents\cs\Ejemplo1\obj\Debug\net9.0\refint\Ejemplo1.dll
 C:\Users\labc205\Documents\cs\Ejemplo1\obj\Debug\net9.0\Ejemplo1.pdb
 C:\Users\labc205\Documents\cs\Ejemplo1\obj\Debug\net9.0\Ejemplo1.genruntimeconfig.cache
 C:\Users\labc205\Documents\cs\Ejemplo1\obj\Debug\net9.0\ref\Ejemplo1.dll
+C:\Users\labc205\Documents\cs\Ejemplo1\obj\Debug\net9.0\Ejemplo1.sourcelink.json
