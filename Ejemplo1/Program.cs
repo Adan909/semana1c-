@@ -6,7 +6,7 @@
         Console.WriteLine("Hello, World!");
         Console.WriteLine("Programa elaborado por: Adán");
         Console.Write("Digita un numero: ");
-        x = Convert.ToInt32(Console.ReadLine());
+        x = Convert.ToInt32(Console.ReadLine());            
         Console.Write("Digita un numero: ");
         y = int.Parse(Console.ReadLine());
         suma = x + y;

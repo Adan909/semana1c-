@@ -1,0 +1,15 @@
+C:\Users\labc112\Documents\semana1c-\suma\obj\Debug\net8.0\suma.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\labc112\Documents\semana1c-\suma\obj\Debug\net8.0\suma.AssemblyInfoInputs.cache
+C:\Users\labc112\Documents\semana1c-\suma\obj\Debug\net8.0\suma.AssemblyInfo.cs
+C:\Users\labc112\Documents\semana1c-\suma\obj\Debug\net8.0\suma.csproj.CoreCompileInputs.cache
+C:\Users\labc112\Documents\semana1c-\suma\obj\Debug\net8.0\suma.sourcelink.json
+C:\Users\labc112\Documents\semana1c-\suma\bin\Debug\net8.0\suma.exe
+C:\Users\labc112\Documents\semana1c-\suma\bin\Debug\net8.0\suma.deps.json
+C:\Users\labc112\Documents\semana1c-\suma\bin\Debug\net8.0\suma.runtimeconfig.json
+C:\Users\labc112\Documents\semana1c-\suma\bin\Debug\net8.0\suma.dll
+C:\Users\labc112\Documents\semana1c-\suma\bin\Debug\net8.0\suma.pdb
+C:\Users\labc112\Documents\semana1c-\suma\obj\Debug\net8.0\suma.dll
+C:\Users\labc112\Documents\semana1c-\suma\obj\Debug\net8.0\refint\suma.dll
+C:\Users\labc112\Documents\semana1c-\suma\obj\Debug\net8.0\suma.pdb
+C:\Users\labc112\Documents\semana1c-\suma\obj\Debug\net8.0\suma.genruntimeconfig.cache
+C:\Users\labc112\Documents\semana1c-\suma\obj\Debug\net8.0\ref\suma.dll

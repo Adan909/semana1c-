@@ -1,0 +1,15 @@
+C:\Users\labc112\Documents\semana1c-\Condicion1\bin\Debug\net8.0\Condicion1.exe
+C:\Users\labc112\Documents\semana1c-\Condicion1\bin\Debug\net8.0\Condicion1.deps.json
+C:\Users\labc112\Documents\semana1c-\Condicion1\bin\Debug\net8.0\Condicion1.runtimeconfig.json
+C:\Users\labc112\Documents\semana1c-\Condicion1\bin\Debug\net8.0\Condicion1.dll
+C:\Users\labc112\Documents\semana1c-\Condicion1\bin\Debug\net8.0\Condicion1.pdb
+C:\Users\labc112\Documents\semana1c-\Condicion1\obj\Debug\net8.0\Condicion1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\labc112\Documents\semana1c-\Condicion1\obj\Debug\net8.0\Condicion1.AssemblyInfoInputs.cache
+C:\Users\labc112\Documents\semana1c-\Condicion1\obj\Debug\net8.0\Condicion1.AssemblyInfo.cs
+C:\Users\labc112\Documents\semana1c-\Condicion1\obj\Debug\net8.0\Condicion1.csproj.CoreCompileInputs.cache
+C:\Users\labc112\Documents\semana1c-\Condicion1\obj\Debug\net8.0\Condicion1.sourcelink.json
+C:\Users\labc112\Documents\semana1c-\Condicion1\obj\Debug\net8.0\Condicion1.dll
+C:\Users\labc112\Documents\semana1c-\Condicion1\obj\Debug\net8.0\refint\Condicion1.dll
+C:\Users\labc112\Documents\semana1c-\Condicion1\obj\Debug\net8.0\Condicion1.pdb
+C:\Users\labc112\Documents\semana1c-\Condicion1\obj\Debug\net8.0\Condicion1.genruntimeconfig.cache
+C:\Users\labc112\Documents\semana1c-\Condicion1\obj\Debug\net8.0\ref\Condicion1.dll
